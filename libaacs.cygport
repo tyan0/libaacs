@@ -1,0 +1,13 @@
+NAME=libaacs
+VERSION=0.12.0
+RELEASE=1
+CATEGORY="Libs"
+LICENSE="LGPL-2.1"
+SRC_URI="https://download.videolan.org/pub/videolan/libaacs/${VERSION}/libaacs-${VERSION}.tar.xz"
+SUMMARY="Library for the Bluray-decryption"
+DESCRIPTION="libaacs is a research project to implement the Advanced Access Content System specification."
+HOMEPAGE="https://www.videolan.org/developers/libaacs.html"
+PKG_NAMES="${NAME}0 ${NAME}-utils ${NAME}-devel"
+libaacs0_CONTENTS="usr/bin/cygaacs-0.dll usr/share/doc/"
+libaacs_utils_CONTENTS="usr/bin/aacs_info.exe"
+libaacs_devel_CONTENTS="usr/include/ usr/lib/"
